@@ -15,7 +15,7 @@ A paper-trading bot for "BTC Ledger: Trade 14 Assets, Keep the Most BTC". It sta
 
 ## Practice window (2026-12-01 to 12-04)
 
-Graded locally with `makefun grade-local --driver process`: score about 1.025 BTC. Across a 27-point grid of EMA lengths and entry gaps, 24 points scored above 1.0, so the defaults sit inside a broad region, not on one lucky setting. The final runs on three new days, so the practice score is only a sanity check.
+Graded locally with `makefun grade-local --driver process`: score about 1.028 BTC (7 trades, worst drawdown 1.8%). See STRATEGY.md. Across a 27-point grid of EMA lengths and entry gaps, 24 points scored above 1.0, so the defaults sit inside a broad region, not on one lucky setting. The final runs on three new days, so the practice score is only a sanity check.
 
 ```
 node main.ts < candles.ndjson
